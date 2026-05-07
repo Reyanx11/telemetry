@@ -1,0 +1,10 @@
+# from opentelemetry import trace
+# from opentelemetry.sdk.trace import TracerProvider
+# from opentelemetry.sdk.trace.export import SimpleSpanProcessor, ConsoleSpanExporter
+# from opentelemetry.sdk.resources import Resource
+
+# def setup_telemetry():
+#     resource = Resource({"service.name": "order-api"})
+#     provider = TracerProvider(resource=resource)
+#     trace.set_tracer_provider(provider)
+#     provider.add_span_processor(SimpleSpanProcessor(ConsoleSpanExporter()))
